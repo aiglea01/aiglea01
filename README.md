@@ -14,9 +14,9 @@ I'm a Computer Science student at the University of León with a passion for cyb
 
 ![Tecnologías](https://skillicons.dev/icons?i=python,java,git,vscode,c,html,css,js)
 
-- **Lenguajes:** Python, Java, C
+- **Lenguages:** Python, Java, C
 - **Web development:** HTML, CSS, JavaScript
-- **Herramientas:** Git, VSCode
+- **Tools:** Git, VSCode
 
 
 ## 📫 Contact me:
