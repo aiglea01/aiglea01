@@ -16,7 +16,7 @@ I'm a Computer Science student at the University of León with a passion for cyb
 
 - **Lenguages:** Python, Java, C, Kotlin, Dart
 - **Web development:** HTML, CSS, JavaScript
-- **Tools:** Git, VSCode
+- **Tools:** Git, VSCode, Android Studio
 
 
 ## 📫 Contact me:
