@@ -12,9 +12,9 @@ I'm a Computer Science student at the University of León with a passion for cyb
 
 ## 🔧 Technologies that I use the most:
 
-![Tecnologías](https://skillicons.dev/icons?i=python,java,git,vscode,c,html,css,js)
+![Tecnologías](https://skillicons.dev/icons?i=python,java,git,vscode,c,html,css,js,kotlin,dart)
 
-- **Lenguages:** Python, Java, C
+- **Lenguages:** Python, Java, C, Kotlin, Dart
 - **Web development:** HTML, CSS, JavaScript
 - **Tools:** Git, VSCode
 
