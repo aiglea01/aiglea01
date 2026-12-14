@@ -8,7 +8,7 @@ I'm a Computer Science student at the University of León with a passion for cyb
 ![Lenguajes](https://github-stats-extended.vercel.app/api/top-langs?username=aiglea01&layout=compact&langs_count=10&theme=dracula)
 
 ## My activity
-![Estadísticas de GitHub](https://github-stats-extended.vercel.app/api?username=aiglea01&show_icons=true&theme=dracula)
+![Estadísticas de GitHub](https://github-stats-extended.vercel.app/api?username=aiglea01&show_icons=true&include_all_commits=true&theme=dracula)
 
 ## 🔧 Technologies that I use the most:
 
